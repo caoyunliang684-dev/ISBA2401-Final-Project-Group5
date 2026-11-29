@@ -11,12 +11,12 @@ git clone https://github.com/caoyunliang684-dev/ISBA2401-Final-Project-Group5.gi
 cd ISBA2401-Final-Project-Group5
 ```
 
-The notebook and its datasets are in [H2/](H2/). From the repository root, run the following commands.
+The complete H2 analysis is [H2_Analysis.ipynb](H2/H2_Analysis.ipynb), in [H2/](H2/) with its datasets. It has four parts: data preparation, group comparisons with t-tests, regression models, and the conclusion and so-what. From the repository root, run the following commands.
 
 ```sh
 cd H2
-python -m pip install jupyterlab pandas matplotlib openpyxl
-python -m jupyterlab H2_Initial_Finding.ipynb
+python -m pip install jupyterlab pandas matplotlib openpyxl scipy statsmodels
+python -m jupyterlab H2_Analysis.ipynb
 ```
 
 The notebook reads the Food Security and Food Balance Sheets datasets and the OGHIST income classification workbook.

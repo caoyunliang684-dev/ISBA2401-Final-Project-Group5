@@ -3,7 +3,7 @@ Final project for ISBA 2401 - Data Analytics with Python Group 5
 
 ## Read and run the H3 final analysis
 
-The [H3 final notebook](H3/H3_Final_English.ipynb) studies food inflation and gender differences in food insecurity using pandas and matplotlib.pyplot. It includes extreme-inflation sensitivity checks, significance tests, gender comparisons, and the final discussion.
+The [H3 final notebook](H3/H3_Final_English.ipynb) studies food inflation and gender differences in food insecurity using pandas and matplotlib.pyplot. It includes descriptive inflation correlations, extreme-inflation sensitivity checks, one paired gender-level t-test for 2020–2022, gender comparisons, and the final discussion. The paired test concerns food insecurity levels; it does not establish a stronger female inflation response.
 
 Download [the complete H3 final package](H3/H3_Final_Submission.zip), extract it, and open `H3_Final_English.html` to read the executed report. To rerun it, open `H3_Final_English.ipynb` in Jupyter through Anaconda Navigator, keep the included `data` folder beside it, and run all cells. See [H3/README.md](H3/README.md) for the findings and details.
 

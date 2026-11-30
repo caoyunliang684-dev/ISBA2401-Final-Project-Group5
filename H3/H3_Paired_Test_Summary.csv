@@ -1,0 +1,11 @@
+Measure,Value
+Period,2020-2022
+Paired countries,141
+Women: mean food insecurity (%),30.707
+Men: mean food insecurity (%),28.678
+Mean female-minus-male gap (pp),2.029
+Standard error of mean gap (pp),0.296
+t statistic,6.846
+Degrees of freedom,140
+Conservative two-sided 5% cutoff,1.984
+Reject zero mean gap at 5%,True

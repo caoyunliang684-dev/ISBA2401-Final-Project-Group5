@@ -8,9 +8,11 @@ Final project for ISBA 2401 - Data Analytics with Python Group 5
 To rerun it, keep the folder structure and run all cells from the top. The notebook finds its four data files by name in the subfolders: `Food_Security_Data_E_All_Data.csv` and `OGHIST_2026_10_08 (1).xlsx` (in `H1/` and `H2/`), `H2/FoodBalanceSheets_E_All_Data/FoodBalanceSheets_E_All_Data.csv` and `H3/Food_CPI.csv`.
 
 ```sh
-python -m pip install jupyterlab pandas numpy matplotlib seaborn scipy statsmodels openpyxl
-python -m jupyterlab ISBA2401_Group5_Final_Project.ipynb
+python3 -m pip install jupyterlab pandas numpy matplotlib seaborn scipy statsmodels openpyxl
+python3 -m jupyterlab ISBA2401_Group5_Final_Project.ipynb
 ```
+
+On Windows or in an Anaconda prompt, type `python` instead of `python3`.
 
 The Food Balance Sheets CSV is stored with Git LFS. Clone the repository with GitHub Desktop or Git LFS (see below); GitHub's "Download ZIP" leaves a small pointer file in its place, and the notebook then cannot read it.
 
@@ -36,8 +38,8 @@ The complete H2 analysis is [H2_Analysis.ipynb](H2/H2_Analysis.ipynb), in [H2/](
 
 ```sh
 cd H2
-python -m pip install jupyterlab pandas matplotlib openpyxl scipy statsmodels
-python -m jupyterlab H2_Analysis.ipynb
+python3 -m pip install jupyterlab pandas matplotlib openpyxl scipy statsmodels
+python3 -m jupyterlab H2_Analysis.ipynb
 ```
 
 The notebook reads the Food Security and Food Balance Sheets datasets and the OGHIST income classification workbook.
